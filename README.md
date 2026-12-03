@@ -1,13 +1,9 @@
-Hi, I'm Mykhailo Yukhymets 👋
+![Mykhailo Yukhymets, Python developer, with a concept of Larry, my desktop robot](./larry.svg)
 
-I build with Python. Right now, I'm creating Larry, a little desktop robot that speaks Ukrainian.
+### Meet Larry
 
-🤖 Larry · Retro Robot
+I'm building a desktop robot that speaks Ukrainian. Larry started as two blinking eyes in a Pygame window. Now he looks around, changes expression, and answers voice commands.
 
-Larry started as two eyes blinking in a Pygame window. Now he looks around, changes expression, and answers voice commands. His face keeps moving while he listens and speaks.
+I'm working on his memory so we can practise German together. I want him to remember the words I keep forgetting.
 
-I'm building his memory with SQLite. He can already store and update facts. Next, I want him to recall them in conversation and help me practise German by remembering which words I find difficult.
-
-Built with: Python · Pygame · SQLite · SpeechRecognition
-
-My long-term goal is to give Larry a physical body with his own screen, microphone, and speaker.
+`Python` `Pygame` `SQLite` `SpeechRecognition`
